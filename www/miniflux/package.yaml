@@ -11,7 +11,7 @@ melange:
   # goes.
   package:
     name: miniflux
-    version: "2.3.5"
+    version: "2.3.6"
     epoch: 0
     description: Minimalist and opinionated feed reader
     copyright:
@@ -32,7 +32,7 @@ melange:
       with:
         repository: https://github.com/miniflux/v2
         tag: ${{package.version}}
-        expected-commit: "faecfa2fac61a91f4f69550bb1afd506c4b51749"
+        expected-commit: "a5ff7e7430ac37b1586fc1497ce640cf74ac258c"
     - runs: |
         CGO_ENABLED=0 go build -buildmode=pie -trimpath \
           -ldflags="-s -w -X miniflux.app/v2/internal/version.Version=${{package.version}}" \
