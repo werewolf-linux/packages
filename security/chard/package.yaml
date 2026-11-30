@@ -7,7 +7,7 @@ update:
 melange:
   package:
     name: chard
-    version: "0.1.0_git20261125"
+    version: "0.1.0_git20261130"
     epoch: 0
     description: Measure which hardening protections a C and C++ toolchain applies
     copyright:
@@ -30,7 +30,7 @@ melange:
       with:
         repository: https://github.com/hexproofdev/chard
         branch: main
-        expected-commit: "7e77bd2a0c0bfb5f359c09857c703fcf30cc3669"
+        expected-commit: "46c7c88da44aa50730b04626a712f1d247e30386"
     - runs: |
         cargo auditable build --release --locked
         target/release/chard --version
