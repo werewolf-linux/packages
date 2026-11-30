@@ -15,7 +15,7 @@ melange:
   # goes.
   package:
     name: mediawiki
-    version: "1.46.3"
+    version: "1.47.0"
     epoch: 0
     description: The wiki engine of Wikipedia, long-term release
     copyright:
@@ -32,8 +32,8 @@ melange:
     - runs: mkdir -p mediawiki
     - uses: fetch
       with:
-        uri: https://releases.wikimedia.org/mediawiki/1.46/mediawiki-${{package.version}}.tar.gz
-        expected-sha256: "c74987cc2da7c88c3644c106a264cc558c3026f2f9ad632a3465925afb3a1395"
+        uri: "https://releases.wikimedia.org/mediawiki/1.47/mediawiki-${{package.version}}.tar.gz"
+        expected-sha256: "28b4b22324e3104bf066debcd59ca81c7d486644c9aa88e746936a7509722879"
         directory: mediawiki
     # Left out besides: the bundled extensions that run a program (Scribunto
     # carries Lua binaries for x86, SyntaxHighlight pygmentize, Math and
