@@ -15,7 +15,7 @@ melange:
   # Wolfi's mattermost-11.7 stopped at 11.7.2 and brings bash.
   package:
     name: mattermost-team
-    version: "12.1.0"
+    version: "12.1.1"
     epoch: 0
     description: Open source collaboration for developer teams (Team Edition)
     copyright:
@@ -33,12 +33,12 @@ melange:
       uses: fetch
       with:
         uri: https://releases.mattermost.com/${{package.version}}/mattermost-team-${{package.version}}-linux-arm64.tar.gz
-        expected-sha256: "3f2fbd8484c5f5fb7d132d2b395272065ef75b048195d0ff045aec37977045e2"
+        expected-sha256: "fe244c4826ad8bef7c6fabc68593cd40898f6c11757497417bf01a0cea71a364"
     - if: ${{build.arch}} == 'x86_64'
       uses: fetch
       with:
         uri: https://releases.mattermost.com/${{package.version}}/mattermost-team-${{package.version}}-linux-amd64.tar.gz
-        expected-sha256: "c54bf811a9c1b3b893b969d3ce4045ad982af26be7a0e67ee2a8a61a53969602"
+        expected-sha256: "6034d2d0e9c81bdcf8126f34a14fdf845a88b6f8a459c9e78550d3ce15bd46cb"
     - runs: |
         home=${{targets.destdir}}/usr/lib/mattermost
         mkdir -p $home/bin
