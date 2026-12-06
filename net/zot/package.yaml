@@ -14,7 +14,7 @@ melange:
   # as a PIE, the form names it and this file goes.
   package:
     name: zot
-    version: "2.1.23"
+    version: "2.1.24"
     epoch: 0
     description: OCI-native container image registry
     copyright:
@@ -36,7 +36,7 @@ melange:
       with:
         repository: https://github.com/project-zot/zot
         tag: v${{package.version}}
-        expected-commit: "d7915e82e6693255338ef7fa9bb15300c82db020"
+        expected-commit: "03c9d02098a5a632d6a022bc4efb631bdf271bd4"
     # Upstream's --version prints build details but omits the injected release tag.
     - runs: patch -p1 < version.patch
     - uses: go-deps
