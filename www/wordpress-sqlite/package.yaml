@@ -6,7 +6,7 @@ update:
 melange:
   package:
     name: wordpress-sqlite-integration
-    version: "3.1.3"
+    version: "3.2.0"
     epoch: 0
     description: WordPress SQLite database integration and drop-in
     copyright:
@@ -24,7 +24,7 @@ melange:
     - uses: fetch
       with:
         uri: https://github.com/WordPress/sqlite-database-integration/releases/download/v${{package.version}}/plugin-sqlite-database-integration.zip
-        expected-sha256: "8e6f281af89612bb21ec6be3000f1a7581bbaf5d0d65515a67aedfad54eb7a72"
+        expected-sha256: "1946c4d571ac1d09d1a7216ac5e6b45fd8c056cdd9afbc52405d0107cc126310"
         extract: false
     - runs: |
         unzip -q plugin-sqlite-database-integration.zip
