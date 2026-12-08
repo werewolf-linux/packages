@@ -19,9 +19,9 @@ brotli-rs==9.1.1 \
     --hash=sha256:c95d5a98756d7f8bea6589774a140d9cf3457959ca0fc7f03b176dcc53a0fd8c \
     --hash=sha256:d756d764decf4d86870a3fd5df32c401ddb49633a27c7ef60500b6e0dda97391
     # via bugsink
-bugsink==2.7.2 \
-    --hash=sha256:125e07d998268b2d61bcda6f97594a1c14a415f0ff9eb08e87cff529f7fa26e6 \
-    --hash=sha256:49450a8bef1c1ef4d54eb291c41e3db19b5ae6516d364969f1cf758b4310f0a2
+bugsink==2.7.3 \
+    --hash=sha256:abd6ceac188ae751d6c3a785dd8e0640e798b7805a13b20ab088bfb39340fe75 \
+    --hash=sha256:d526cb5c267bad765e5660e9a8e844b86fe7003790b88d3b997c991cc5d71798
     # via -r requirements.in
 certifi==2026.11.20 \
     --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f \
