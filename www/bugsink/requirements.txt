@@ -19,9 +19,9 @@ brotli-rs==9.1.1 \
     --hash=sha256:c95d5a98756d7f8bea6589774a140d9cf3457959ca0fc7f03b176dcc53a0fd8c \
     --hash=sha256:d756d764decf4d86870a3fd5df32c401ddb49633a27c7ef60500b6e0dda97391
     # via bugsink
-bugsink==2.7.1 \
-    --hash=sha256:09c31bfe96a16cb5e66503d408e4040d79824739e1ba6d7779d6495463509f54 \
-    --hash=sha256:8ccbc8efcc16fb7ef950232c34b9640bf4865729315a2575796c42e339df237d
+bugsink==2.7.2 \
+    --hash=sha256:125e07d998268b2d61bcda6f97594a1c14a415f0ff9eb08e87cff529f7fa26e6 \
+    --hash=sha256:49450a8bef1c1ef4d54eb291c41e3db19b5ae6516d364969f1cf758b4310f0a2
     # via -r requirements.in
 certifi==2026.11.20 \
     --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f \
@@ -209,15 +209,10 @@ django==5.2.18 \
     --hash=sha256:92ed81d500be6408ecd704d7bd1366c534f30427bffcc63c5fefb129561aec7c
     # via
     #   bugsink
-    #   django-admin-autocomplete-filter
     #   django-tailwind
     #   djangorestframework
     #   drf-spectacular
     #   drf-spectacular-sidecar
-django-admin-autocomplete-filter==0.7.1 \
-    --hash=sha256:5a8c9a7016e03104627b80b40811dcc567f26759971e4407f933951546367ba0 \
-    --hash=sha256:b2a71be2c4a68f828289eb51f71316dbdfac00a1843f53df1fbe4767aad2e3c0
-    # via bugsink
 django-tailwind==4.2.0 \
     --hash=sha256:60bae45a9981bdf3ebaaa4a8e588533327c90e5857a64f57c26a39b7f234ac0e \
     --hash=sha256:ff40ccb263faefac555fbaa340d6014f2b07fee6be2c8d5659f2cd63dbce02e9
@@ -243,6 +238,17 @@ ecma426==0.2.0 \
 fastjsonschema==2.22.2 \
     --hash=sha256:0fb3915616adac85ccfdd737d26be1089845d2019819505b42d39888458f74d4 \
     --hash=sha256:72064e12356a7d6ef02165be2946b9abadbdf238536e07eb587e3dbaa33099cf
+    # via bugsink
+ferrigments==2.21.0.post3 \
+    --hash=sha256:0b2774b81a2d67c57073924ebdfa43835c528fff54a6871b2c3c3dddb7c81729 \
+    --hash=sha256:260f6bea2db886201b2389ccbd3f2834a75ae60687ba780d31c28fcb58ac9759 \
+    --hash=sha256:3cc815aa4d21c81b95416af34b84995ef4c4bb54f27d596b7b2a0057559a37b1 \
+    --hash=sha256:410fdce4f513f2ca423f23fb6b492fd794c5b1f1a8d6b634da9077bd55243a73 \
+    --hash=sha256:57e148bdcc99538e8f679a450651a52c27d4833829df900f1364b92a9ce3b673 \
+    --hash=sha256:d063c49324c7692d8f5dc70e5b15aec8892cbfb3994b84cd8930aad9b5014218 \
+    --hash=sha256:db7d5858e7257ad6620fa4c259e579ef7430dadb8c4412c84ed61d4f9f509bb8 \
+    --hash=sha256:eaeb971a5b6b4dfa6783edbebac8a442b9e39e2296713f089a8545deb0afb811 \
+    --hash=sha256:eeeb50c504264ab50691b2ff5da9b0bd8861e5e84895294c5df80bd9dfcadcf7
     # via bugsink
 gunicorn==27.0.1 \
     --hash=sha256:378b26b9a38adcf4592f28828233c1716acc55e833ea06bf48719782efaa0d10 \
@@ -273,10 +279,6 @@ jsonschema-specifications==2025.9.1 \
 monofy==1.2.0 \
     --hash=sha256:98bff64a1be5c4ba0859ea505d3c98f136e3e4479f94c5d47702882f6817d0c3 \
     --hash=sha256:da304804591ef0577387b831c9ac045640815291c05bd8c674de23c9f8731687
-    # via bugsink
-pygments==2.21.0 \
-    --hash=sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9 \
-    --hash=sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c
     # via bugsink
 python-dateutil==4.0.0 \
     --hash=sha256:a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c \
@@ -499,13 +501,13 @@ rpds-py==2026.9.1 \
     # via
     #   jsonschema
     #   referencing
-semver==3.1.0 \
-    --hash=sha256:14bc073439513d7773662a338f4db9829cf16c12b74b9568e2d2689975fbd7fc \
-    --hash=sha256:6e4998f8b4762acdfea85f9bfd5b4032e0bb50038dc04bf82011b42d5d1145c5
+semver==3.2.1 \
+    --hash=sha256:0758c6e930eaa92d1fa6522cdfaed9f1d7d960e969e690a9438bbcf87fbe8cde \
+    --hash=sha256:51f2a9e3d7104549ee62a6e8951a9bcec81d4b9b99b4525b268ce2d42f137278
     # via bugsink
-sentry-sdk==2.72.0 \
-    --hash=sha256:0d2ffbc28ee2e63cbaf3d015e93b448cffcc3ef3be03a44704ad36ade72faa95 \
-    --hash=sha256:3e13ace4ffd0b3cc78288236edfc4e4bd90eb12a396cc5845fa10a58ff289f50
+sentry-sdk==3.0.2 \
+    --hash=sha256:28d9a54cfd3a278618ebb883c1eb93957505f0688d4c15c8ffc9c56ec3bc7c19 \
+    --hash=sha256:373f0a15aec8faccfac73bc5e2936224b3ed0802d4316065d418ff3898b9a2da
     # via bugsink
 sqlparse==0.6.0 \
     --hash=sha256:113c35c75365ab9cc9c7231d68c6428fb11c085fc8e9eb1ad659b7ddbf6cd2b9 \
