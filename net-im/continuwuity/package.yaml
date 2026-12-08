@@ -15,7 +15,7 @@ melange:
   # ships it, the form names the package and this file goes.
   package:
     name: continuwuity
-    version: "26.11.0"
+    version: "26.11.1"
     epoch: 0
     description: A Matrix homeserver, the continuation of conduwuit
     copyright:
@@ -41,7 +41,7 @@ melange:
       with:
         repository: https://github.com/continuwuity/continuwuity
         tag: v${{package.version}}
-        expected-commit: "13620144d784cda1370f2b2fd9ce10856ee67bc3"
+        expected-commit: "689e7a80f8507657bd482e3b3fd4ece96907fe21"
     - runs: |
         # OIDC also uses download_media; its imports cannot depend on previews.
         patch --batch --fuzz=0 -p1 < no-preview-build.patch
