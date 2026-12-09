@@ -10,7 +10,7 @@ test:
 melange:
   package:
     name: langflow
-    version: "1.13.5"
+    version: "1.14.0"
     epoch: 0
     description: Langflow editor, API and local CPU inference on hardened Python
     copyright:
@@ -51,18 +51,18 @@ melange:
   pipeline:
     - uses: fetch
       with:
-        uri: "https://files.pythonhosted.org/packages/23/d4/778129a5eb57f288f8150624f8d933b03c8e7be8b8f226bab004a6f9ef13/langflow-1.13.5-py3-none-any.whl"
-        expected-sha256: "2997ddab8a3782a513dc604622bc38e6c4beccf28754bbb6acc666b1956aa69f"
+        uri: "https://files.pythonhosted.org/packages/ba/70/5b3a9cf2b53860ac0e665d1ecdf4b6f5e4b74f83d9e5017ea6c10f07e371/langflow-1.14.0-py3-none-any.whl"
+        expected-sha256: "85498f85155dfedf4a34c40ba9f0818f0fbfeb995c8f9c34721f1b20331a5ae4"
         extract: false
     - uses: fetch
       with:
-        uri: "https://files.pythonhosted.org/packages/65/0b/6f069e935dcb4423b22aa71c6357a6b50b7ae4786370922e5d633c9a57ca/langflow_base-1.13.5-py3-none-any.whl"
-        expected-sha256: "7664f09399201ca92b819754fc6fc697955db13b0d99504c56b5c852168648c6"
+        uri: "https://files.pythonhosted.org/packages/c5/42/b9b3cdf296230ce60d624e37f8d9eef47724a5ded2abf9eb2db7c0ff18e6/langflow_base-1.14.0-py3-none-any.whl"
+        expected-sha256: "2e4845f37536a80dffbe6fbad7f1e2944f21d85a5e0279c6f8923521c138ce74"
         extract: false
     - uses: fetch
       with:
-        uri: "https://files.pythonhosted.org/packages/d7/2b/e388c4859f9429fea69d74c952459c1d9c6bb98a0222779b6a4c94b0fb94/lfx-1.13.5-py3-none-any.whl"
-        expected-sha256: "71fbff66e811309316adbd63b43c8171d33f9c2e73123b4b68ade035b0616bdc"
+        uri: "https://files.pythonhosted.org/packages/e4/8d/4ac6fc6117ea24ac1839403e0e7d878a6c3e92f58e44a7c8576fc3726a52/lfx-1.14.0-py3-none-any.whl"
+        expected-sha256: "200f4a07e473ad9953bf50939f4e7233ba82d1fb731a8f39480fc130759e1782"
         extract: false
     - runs: |
         # Use CP315 wheel tags. Only metadata's Python upper bounds are bypassed;
@@ -76,7 +76,7 @@ melange:
         /usr/lib/langflow/bin/python -m pip install --no-deps --ignore-requires-python \
           --require-hashes --prefer-binary --only-binary=apsw,chromadb -r minimal-requirements.txt
         /usr/lib/langflow/bin/python -m pip install --no-deps --ignore-requires-python \
-          langflow-1.13.5-py3-none-any.whl langflow_base-1.13.5-py3-none-any.whl lfx-1.13.5-py3-none-any.whl
+          langflow-1.14.0-py3-none-any.whl langflow_base-1.14.0-py3-none-any.whl lfx-1.14.0-py3-none-any.whl
         # APSW's wheel bundles non-PIE SQLite diagnostic executables. Langflow
         # uses the binding, not those command-line tools.
         rm -rf /usr/lib/langflow/lib/python3.15/site-packages/apsw/sqlite_extra_binaries
