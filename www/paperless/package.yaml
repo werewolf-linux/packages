@@ -16,7 +16,7 @@ melange:
   # this file goes.
   package:
     name: paperless
-    version: "3.5.1"
+    version: "3.6.0"
     epoch: 0
     description: Document management with OCR, tags and full-text search
     copyright:
@@ -55,7 +55,7 @@ melange:
     - uses: fetch
       with:
         uri: https://github.com/paperless-ngx/paperless-ngx/releases/download/v${{package.version}}/paperless-ngx-v${{package.version}}.tar.xz
-        expected-sha256: "51fcc4e9ca436c46b3253fa84e90a5392625213ce09ce301cbcded679f2009cb"
+        expected-sha256: "b2904123d36d8fd45f3590696906f068f4bb7602a7e88318df7b00fe6ee66ad7"
         directory: paperless
     # The lock is the release's. --no-emit-package drops the assistant's
     # stack and keeps every other pin, hashes included. Importing the
