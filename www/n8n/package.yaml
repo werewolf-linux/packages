@@ -17,7 +17,7 @@ melange:
   package:
     name: n8n
     version: "2.50.9"
-    epoch: 0
+    epoch: 1
     description: n8n workflow automation on hardened Node.js
     copyright:
       - license: LicenseRef-Sustainable-Use
@@ -27,8 +27,8 @@ melange:
         - nodejs-26>=26.12.0-r2000
         - libstdc++
   vars:
-    launcher-version: "1.6.1"
-    launcher-commit: "09775ca06f25267a643ae86eee9dd8c309a377d1"
+    launcher-version: "1.6.2"
+    launcher-commit: "529645df37085dab9307c64415364cfe2c000e78"
   environment:
     contents:
       repositories:
@@ -57,7 +57,7 @@ melange:
     - uses: fetch
       with:
         uri: https://codeload.github.com/n8n-io/task-runner-launcher/tar.gz/${{vars.launcher-commit}}
-        expected-sha256: "f076ec58f059e0fd69892e8bc842cc164ecbb43d6c70412fec9015b78eee8dcc"
+        expected-sha256: "ce0e202a3b6498d877af706517372f09a803b4cdb2a86f7e02352045c8c82237"
         extract: false
     - runs: |
         # Build native addons for the same Node major as the hardened runtime.
