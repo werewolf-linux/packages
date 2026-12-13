@@ -14,8 +14,8 @@ melange:
   # rebuilds when this file changes.
   package:
     name: postdoc
-    version: "0.2.0_git20261212"
-    epoch: 1
+    version: "0.2.0_git20261213"
+    epoch: 0
     description: Worker and server coordination for the Atomdrift analysis fleet
     copyright:
       - license: Apache-2.0
@@ -41,7 +41,7 @@ melange:
       with:
         repository: https://github.com/atomdrift-project/postdoc
         branch: main
-        expected-commit: "aef596002799b476ea4550c199919a573ba248e5"
+        expected-commit: "18411feda8c6d301d61299cb27372dc300ba9a36"
     # Cargo's own git, not libgit2, fetches the engines: it follows the
     # environment's CA bundle and proxy as the rest of the build does.
     - runs: |
