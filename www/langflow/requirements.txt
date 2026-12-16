@@ -1256,9 +1256,9 @@ fastapi==0.143.3 \
     #   langflow-base
     #   lfx
     #   sentry-sdk
-fastapi-pagination==0.16.1 \
-    --hash=sha256:a91f030f764a5077b6cea41bc1df8c4cf738ac5bad2dc29977f3f0482e6202d2 \
-    --hash=sha256:c43a4286f7dd4c25501da7f5ae84a89172d3c5f3c4a93b4bc8c6639ed754d11d
+fastapi-pagination==0.17.0 \
+    --hash=sha256:3a5439765f6e6664169837cdb796bf7c322cf7df47f35a30f6d213b061801ea2 \
+    --hash=sha256:439ff3354344b05af41649433c217cfef9e670b7460913091aac79db7e2c0605
     # via langflow-base
 fastavro==1.13.1 \
     --hash=sha256:01810229c86dcec75da8cc08f18f509e7a1883681c5c83c69f85589998440624 \
@@ -2698,8 +2698,8 @@ lfx-datastax==0.3.3 \
 lfx-discord==0.1.0 \
     --hash=sha256:6c915a70eb6284a7b58ca42d37d7fd7dc74915ffbea7a5b59f03ed12fd7c0566
     # via langflow
-lfx-docling==0.3.0 \
-    --hash=sha256:f90a0f28313052b34468281d7bd315a5ca5547d632d45bfb8c74db5723130d7d
+lfx-docling==0.3.2 \
+    --hash=sha256:2d8aa92d85c92d4e11560fd9215caa3bdc0700e005fe5451b062e32a80256629
     # via langflow
 lfx-github==0.1.2 \
     --hash=sha256:d67ae6c349d4d8e4dd8e3eb33073901c2cb9656f6e585834df18327a41c32d29
@@ -2722,8 +2722,8 @@ lfx-microsoft==0.2.0 \
 lfx-ollama==0.2.1 \
     --hash=sha256:842b845397f288f7381b98f82d851eca9f21f0f5feabd3bd44fdb022f366e442
     # via langflow
-lfx-openai==0.2.1 \
-    --hash=sha256:d39d058ed2629ed3f6fba9195a76d416f1eebc3149349ccb4396bf5903a48312
+lfx-openai==0.3.0 \
+    --hash=sha256:239e10d389a54ced648c21231f0205ad46173954c883bdddc99aa254049920da
     # via langflow
 lfx-openai-compatible==0.2.1 \
     --hash=sha256:7d58c4dde2301af6883564af2352629ee73c557f150b9cd48f152f48ac3b2950
@@ -2743,8 +2743,8 @@ lfx-slack==0.3.0 \
 lfx-telegram==0.1.1 \
     --hash=sha256:d57996dbde78d0f9587863d39ccb9c086d6010d8b92144e7df07c0c2ef79a6d0
     # via langflow
-lfx-toolguard==0.3.5 \
-    --hash=sha256:7f7633a7932f2ac67472bf12ba3b71b3cbdfa0d4ea18329bbd116adda21768cf
+lfx-toolguard==0.3.6 \
+    --hash=sha256:6b46c111b799299943c642902433fe0c56bbe021749fbf1b858a0bd6697c0cdd
     # via langflow
 lfx-vllm==0.2.1 \
     --hash=sha256:600fac6ad9676308a0fa823a1b1d12817ebf5451b230bb6aed105689fd4f0d47
