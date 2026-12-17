@@ -9,7 +9,7 @@ melange:
   # There is no musl build for arm64, so both arches take the glibc binary.
   package:
     name: velociraptor
-    version: "0.77.4"
+    version: "0.77.5"
     epoch: 0
     description: Endpoint visibility and collection server
     copyright:
@@ -27,13 +27,13 @@ melange:
       uses: fetch
       with:
         uri: https://github.com/Velocidex/velociraptor/releases/download/v${{package.version}}/velociraptor-v${{package.version}}-linux-arm64.gz
-        expected-sha256: "908eda7aaaf46f4a988b282cabbe7844c273ad185d5c9846aa33518ff5e2708c"
+        expected-sha256: "662f607814fb4d94c03adbf0443e3d2beaa224bdd9044df5df2304fa040b1ca2"
         extract: false
     - if: ${{build.arch}} == 'x86_64'
       uses: fetch
       with:
         uri: https://github.com/Velocidex/velociraptor/releases/download/v${{package.version}}/velociraptor-v${{package.version}}-linux-amd64.gz
-        expected-sha256: "890c1b8458276909cfbbfb2edad2e0b9c31672b95532e41516c39d2537925157"
+        expected-sha256: "41cc22064053d274c3546055689712969f7ddfcf430886ffbdecc6de32af709e"
         extract: false
     - runs: |
         gzip -d velociraptor-v${{package.version}}-linux-*.gz
