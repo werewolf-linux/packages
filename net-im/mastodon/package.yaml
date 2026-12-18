@@ -14,7 +14,7 @@ melange:
   # when Wolfi ships it, the form names the package and this file goes.
   package:
     name: mastodon
-    version: "5.0.3"
+    version: "5.0.4"
     epoch: 0
     description: Decentralized social network server
     copyright:
@@ -57,7 +57,7 @@ melange:
     - uses: fetch
       with:
         uri: https://github.com/mastodon/mastodon/archive/refs/tags/v${{package.version}}.tar.gz
-        expected-sha256: "f62d8822d9ac540d5f1299b14df4aec598eba30e8cf089a1f3e2fcfbba98f7ef"
+        expected-sha256: "5736414e8fc23e17cc7201b517f8af5318195b664575824c89783e8ee9048661"
     # Built where it runs, /usr/lib/mastodon, since bootsnap's cache and
     # some gems record their paths. Gems as Mastodon's image installs them,
     # less those for development and tests, into vendor/bundle, each from
