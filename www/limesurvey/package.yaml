@@ -16,13 +16,13 @@ melange:
   # is; when Wolfi ships it, the form names the package and this file goes.
   package:
     name: limesurvey
-    version: "7.15.0"
+    version: "7.15.1"
     epoch: 0
     description: Online survey tool
     copyright:
       - license: GPL-2.0-or-later
   vars:
-    build: "261215"
+    build: "261217"
   environment:
     contents:
       repositories:
@@ -37,7 +37,7 @@ melange:
     - uses: fetch
       with:
         uri: https://download.limesurvey.org/latest-master/limesurvey${{package.version}}+${{vars.build}}.zip
-        expected-sha256: "01fc137f80384a938ad882cb75e91d1d7f9e9670346fc14cad78e25570526712"
+        expected-sha256: "8cd6ce0ffd6331305f787c47f8f2f20a63e3d033d0863407e78f4f2e00d4374f"
         extract: false
     - runs: |
         unzip -q limesurvey${{package.version}}+${{vars.build}}.zip
