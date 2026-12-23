@@ -14,8 +14,8 @@ melange:
   # can go to wolfi-dev/os.
   package:
     name: mox
-    version: 0.0.17
-    epoch: 8
+    version: "0.0.18"
+    epoch: 0
     description: Modern full-featured open source secure mail server
     copyright:
       - license: MIT
@@ -36,7 +36,7 @@ melange:
       with:
         repository: https://github.com/mjl-/mox
         tag: v${{package.version}}
-        expected-commit: 1c9587665b321199312e11b6a47a0480a9e2750f
+        expected-commit: "c2ddfced3216c087bd9d4fe41c9254ac52599c12"
     # Two changes, for leash. Upstream, mox starts as root, binds its ports
     # and execs itself as its user, handing the listeners over in
     # MOX_SOCKETS; started as any other user without them, it refuses. leash
