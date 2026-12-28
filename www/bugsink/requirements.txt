@@ -19,9 +19,9 @@ brotli-rs==9.1.1 \
     --hash=sha256:c95d5a98756d7f8bea6589774a140d9cf3457959ca0fc7f03b176dcc53a0fd8c \
     --hash=sha256:d756d764decf4d86870a3fd5df32c401ddb49633a27c7ef60500b6e0dda97391
     # via bugsink
-bugsink==2.7.3 \
-    --hash=sha256:abd6ceac188ae751d6c3a785dd8e0640e798b7805a13b20ab088bfb39340fe75 \
-    --hash=sha256:d526cb5c267bad765e5660e9a8e844b86fe7003790b88d3b997c991cc5d71798
+bugsink==2.7.4 \
+    --hash=sha256:0aa4480c0acfa8edd13fda5e37538469e19731ec8605cc9280fd2899bdf02c64 \
+    --hash=sha256:6234afcc511c1402a3e455aa5f9b4d01e185db447166a545cc1ac119d252851f
     # via -r requirements.in
 certifi==2026.11.20 \
     --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f \
@@ -213,9 +213,9 @@ django==5.2.18 \
     #   djangorestframework
     #   drf-spectacular
     #   drf-spectacular-sidecar
-django-tailwind==4.2.0 \
-    --hash=sha256:60bae45a9981bdf3ebaaa4a8e588533327c90e5857a64f57c26a39b7f234ac0e \
-    --hash=sha256:ff40ccb263faefac555fbaa340d6014f2b07fee6be2c8d5659f2cd63dbce02e9
+django-tailwind==4.3.1 \
+    --hash=sha256:439d183e5c35d49a208a12d9554d0f1cae6c85e5f133b299f0f4a1785aa6f78c \
+    --hash=sha256:7c8be0bf181695c18356a6ba79d0b5c9379ea3336439eaf1b8647ed420631d94
     # via bugsink
 djangorestframework==3.18.3 \
     --hash=sha256:446a9b352e7eff630421ab3f2328bd2401b109a9470afa4a31189994911ed030 \
@@ -239,16 +239,16 @@ fastjsonschema==2.22.2 \
     --hash=sha256:0fb3915616adac85ccfdd737d26be1089845d2019819505b42d39888458f74d4 \
     --hash=sha256:72064e12356a7d6ef02165be2946b9abadbdf238536e07eb587e3dbaa33099cf
     # via bugsink
-ferrigments==2.21.0.post3 \
-    --hash=sha256:0b2774b81a2d67c57073924ebdfa43835c528fff54a6871b2c3c3dddb7c81729 \
-    --hash=sha256:260f6bea2db886201b2389ccbd3f2834a75ae60687ba780d31c28fcb58ac9759 \
-    --hash=sha256:3cc815aa4d21c81b95416af34b84995ef4c4bb54f27d596b7b2a0057559a37b1 \
-    --hash=sha256:410fdce4f513f2ca423f23fb6b492fd794c5b1f1a8d6b634da9077bd55243a73 \
-    --hash=sha256:57e148bdcc99538e8f679a450651a52c27d4833829df900f1364b92a9ce3b673 \
-    --hash=sha256:d063c49324c7692d8f5dc70e5b15aec8892cbfb3994b84cd8930aad9b5014218 \
-    --hash=sha256:db7d5858e7257ad6620fa4c259e579ef7430dadb8c4412c84ed61d4f9f509bb8 \
-    --hash=sha256:eaeb971a5b6b4dfa6783edbebac8a442b9e39e2296713f089a8545deb0afb811 \
-    --hash=sha256:eeeb50c504264ab50691b2ff5da9b0bd8861e5e84895294c5df80bd9dfcadcf7
+ferrigments==2.21.1.post1 \
+    --hash=sha256:0faebcca0f443f09ccd58b7cb84ec244f4da96dd8bed106ce978441e719eac01 \
+    --hash=sha256:1acd11ff7e0ca49a2819babc1a1d533c0752400c72e9757df017945c98e18ab6 \
+    --hash=sha256:76c7f012980d9fb867809def9dc62a60bf8432f95c2ad2515a38510f7b1e6ab9 \
+    --hash=sha256:947a71c8ce47845b1eefeafadf19d3cecf92f996a2db5dd24093a4ca4e8be00c \
+    --hash=sha256:b7265512776ca40027600d585301dfa1f0ecd1dcd7ddca88f9c24b3b28df1fef \
+    --hash=sha256:cfeab9bd8994a4e1ec0c7545fcd758372c566d263bc3bad2187e3b4518c5e9c8 \
+    --hash=sha256:e41746de20f83fb4a39d2a4345289000eccbf89ced27ab82070ad88d481b711e \
+    --hash=sha256:e52e701dffb79305bd2c8c3c5a1fbdf3fe714b0b12691bd3fe6322f16aca16eb \
+    --hash=sha256:f4d007ee71423ad6ccdcac18b163abb5d24364c2f3754e4dcb0ac8e76162bd8b
     # via bugsink
 gunicorn==27.0.1 \
     --hash=sha256:378b26b9a38adcf4592f28828233c1716acc55e833ea06bf48719782efaa0d10 \
@@ -513,12 +513,12 @@ sqlparse==0.6.0 \
     --hash=sha256:113c35c75365ab9cc9c7231d68c6428fb11c085fc8e9eb1ad659b7ddbf6cd2b9 \
     --hash=sha256:b861c0288ce2fa56209a9a6412d2e066ac664b3873b89c26c9d8415e8e32996f
     # via django
-symalot==1.0.1 \
-    --hash=sha256:444ffe2a4ab101aefe7b784f1dc5dabf2e8c296c1e868cc5e9e4846cbf5b36ac \
-    --hash=sha256:8db2fda11b93cdd76997d6d0dca1747ba1a0cf14e2f981e1b567203f0bcc603d \
-    --hash=sha256:9764215361ccbb5e9abb331ecc88721332d26cf1ffba979ba0ecb60d568b1628 \
-    --hash=sha256:ddb7f3c383639ca8176565b40020b0bc90ef17d8416893a5df539bce85ed5747 \
-    --hash=sha256:f40761d406b0eac315c878fff197f33996eb2e4e25e0600417b87efec3c55cff
+symalot==1.1.0 \
+    --hash=sha256:2566aa5d3e087404e6b9d29ad1eef852114cc6431ce2b026f9bb76802caa72ce \
+    --hash=sha256:2e4cadbdd0ebdd117bcdd709e4f7a7d96ad8e0db9dd38cf727cb485728e411f1 \
+    --hash=sha256:4f6ce78f2ec76b0f3b41ae76c101e5edaf2b255e22ccd0250850af9eb90e1596 \
+    --hash=sha256:6aa38680800e99264eeb545c0db4ca2a81e89f80c0bb441af80f958d57a75c86 \
+    --hash=sha256:80a05086a0e9ee332cd7e4c0a4bbe2644d5093e53ca16eae2d86bdd917b714a7
     # via bugsink
 tzdata==2026.6 \
     --hash=sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec \
