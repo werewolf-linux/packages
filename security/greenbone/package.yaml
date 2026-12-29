@@ -15,12 +15,12 @@ melange:
   package:
     name: pg-gvm
     version: "22.6.20"
-    epoch: 2
+    epoch: 3
     description: Greenbone PostgreSQL extension and its base library
     copyright:
       - license: GPL-3.0-or-later
   vars:
-    gvm-libs-version: "23.23.0"
+    gvm-libs-version: "23.24.0"
   environment:
     contents:
       repositories:
@@ -42,7 +42,7 @@ melange:
     - uses: fetch
       with:
         uri: https://github.com/greenbone/gvm-libs/archive/refs/tags/v${{vars.gvm-libs-version}}.tar.gz
-        expected-sha256: "6e0b07deb278eb79be681c7f01bcdb1efa50b0788884278d48f6953aef232751"
+        expected-sha256: "bb392b389ae0ee14404555c663b59511d2d1536b7b0eaccca7ab8e2aea4dd7a2"
         directory: gvm-libs
     - uses: fetch
       with:
